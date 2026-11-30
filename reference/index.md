@@ -5,7 +5,7 @@ Generated from the compiler and its corpus. Every table is projected from a norm
 > [!NOTE]
 > **GENERATED — do not edit.** `tools/refgen.py` in the compiler repo writes these pages.
 >
-> channel `%rc` · commit `c03820f` (master) · corpus 1240 vectors · 2026-11-25
+> channel `%rc` · commit `22a5c0e` (sigilante/env-join-check) · corpus 1241 vectors · 2026-11-30
 
 ## Writing Jock
 
@@ -53,7 +53,7 @@ The compiler talking back, and what it means.
 
 ### [Refusal tags](tags/)
 
-All 208 refusals the compiler can raise: 169 with the minimal program that triggers one, 30 pinned only by an AST-level vector, 9 pinned by nothing at all.
+All 209 refusals the compiler can raise: 169 with the minimal program that triggers one, 30 pinned only by an AST-level vector, 10 pinned by nothing at all.
 
 [`tags/`](tags/) — the page · [`tags.md`](tags.md) — the same content as raw Markdown
 

@@ -5,7 +5,7 @@ Every literal form Jock can spell, the aura each carries, and the names the lang
 > [!NOTE]
 > **GENERATED — do not edit.** `tools/refgen.py` in the compiler repo writes this page.
 >
-> channel `%rc` · commit `c03820f` (master) · corpus 1240 vectors · 2026-11-25
+> channel `%rc` · commit `22a5c0e` (sigilante/env-join-check) · corpus 1241 vectors · 2026-11-30
 
 ## The literal inventory
 

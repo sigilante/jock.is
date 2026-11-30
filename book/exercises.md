@@ -5,7 +5,7 @@
 > [!NOTE]
 > **GENERATED — do not edit.** `tools/refgen.py` writes this page.
 >
-> channel `%rc` · commit `c03820f`
+> channel `%rc` · commit `22a5c0e`
 
 ## The gradient
 

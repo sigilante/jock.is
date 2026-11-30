@@ -5,7 +5,7 @@
 > [!NOTE]
 > **GENERATED — do not edit.** `tools/grammar.py` writes the productions and checks them against `crates/jockc/hoon/lib/parse.hoon`; `tools/refgen.py` lays out this page.
 >
-> channel `%rc` · commit `c03820f` (master) · 2026-11-25
+> channel `%rc` · commit `22a5c0e` (sigilante/env-join-check) · 2026-11-30
 
 ## Where these come from
 

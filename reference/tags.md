@@ -5,16 +5,16 @@ Every refusal the Jock compiler can raise, the minimal program that raises it, a
 > [!NOTE]
 > **GENERATED — do not edit.** `tools/refgen.py` in the compiler repo writes this page.
 >
-> channel `%rc` · commit `c03820f` (master) · corpus 1240 vectors · 2026-11-25
+> channel `%rc` · commit `22a5c0e` (sigilante/env-join-check) · corpus 1241 vectors · 2026-11-30
 
 |  | count |  |
 |---|---:|---|
-| tags the compiler can raise | 208 | 203 `~|` heads + 7 `$diag` members |
+| tags the compiler can raise | 209 | 204 `~|` heads + 7 `$diag` members |
 | **with a runnable program** | **169** | the vector carries source, and the page shows it |
 | no input can reach the guard | 36 | registered with the reason, and the registry is checked |
 | …of those, still pinned by a vector | 30 | an AST- or judgment-level row reaches the arm directly |
 | …and pinned by nothing | 6 | nothing to point an input at |
-| compiler invariant with a tripwire | 2 | a vector green only while the invariant holds |
+| compiler invariant with a tripwire | 3 | a vector green only while the invariant holds |
 | **reachable, and pinned by nothing** | **1** | the gap list |
 | AST-level only, with no reason recorded | 0 | the other gap: pinned, but never watched from a program |
 
@@ -1580,12 +1580,13 @@ Stronger than a registry entry, and listed apart from it. No input reaches these
 
 | tag | tripwire vector |
 |---|---|
+| `%env-join` | `t-env-join-tripwire` |
 | `%mint-meth-fore` | `t-meth-fore-tripwire` |
 | `%module-type` | `t-module-type-tripwire` |
 
 ## Tags pinned by nothing
 
-Reachable, and no vector asserts them: 1 of 208. Simultaneously a documentation gap — there is no verified explanation to emit — and a test gap. Listed rather than dropped, so the gap is visible.
+Reachable, and no vector asserts them: 1 of 209. Simultaneously a documentation gap — there is no verified explanation to emit — and a test gap. Listed rather than dropped, so the gap is visible.
 
 **`%impl-conflict`** — Two libraries supplying different impl facts for one (trait, head) pair. Not reached from any spelling tried: two modules each declaring their own trait do not collide, because a module’s trait is its own, and the single-module spelling refuses `%mint-impl-coh` first. Probed, not inferred.
 
