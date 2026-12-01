@@ -1636,11 +1636,38 @@ far from the grammar that caused it.
 > have been a design error when it was written, rather than a
 > formatter bug found later.
 
+A third category sits between representable and refused: *transparent
+grouping*, a form the grammar accepts, the AST does not record, and
+nothing is lost by, because it cannot change what the program means.
+Grouping is the whole of it, and the list is closed rather than a
+judgement: it is the forms `jock_fmt::law` takes out of both token
+streams before comparing them — grouping parentheses, the optional
+separator before a closing delimiter, a `;` after a closing brace, and
+a redundant brace pair around an expression or a statement spine.
+Adding a member means editing that filter, which is where the fuzz
+search contradicts anything that is not in fact transparent.
+
+> The carve-out was approved 2026-12-01, with the acknowledgement that
+> it may become controversial. The rule landed without it and was false
+> the same day: `{ print ""; true }` prints as `print(""); true`,
+> because `p-brace` hands back the inner spine, so the braces are
+> accepted, unrecorded, and neither representable nor refused. The
+> alternative was to refuse a redundant brace block — which no tracked
+> source writes, so it would have cost the corpus nothing, but it is a
+> language change rather than a carve-out. The risk is plain: a
+> category defined as "it cannot change meaning" is one an argument can
+> be pushed into. It is held closed by being EXECUTABLE rather than by
+> being short.
+
 The formatter is where a violation shows, so that is where it is
 caught: `jock-fmt`'s corpus laws require that printing re-parses, that
 it is idempotent, and that the output carries the **same token
-multiset** as the input modulo parenthesisation — the last of which a
-discarded token breaks even in a file with no comments to misplace.
+multiset** as the input modulo the transparent forms above — the last
+of which a discarded token breaks even in a file with no comments to
+misplace. Since 2026-12-01 the same laws also run over
+grammar-directed programs the corpus never wrote (`jock-vex`'s fuzz
+lane), which is what reaches a construct nothing has used — the state
+the qualifier was in for months.
 ⟨`t-parse-patt-qualified`, `t-arc-patt-bare`⟩
 
 The rule's original subject, and the reversal that followed, are

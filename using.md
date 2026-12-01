@@ -32,7 +32,7 @@ place is louder and worse:
 ```
 $ zsh tools/jockc.sh check --data-dir crates/jockc/hoon/lib m.jock
 /Users/neal/Code/jock/tools/check.sh:shift:70: shift count must be <= $#
-jockc: cannot read the check report: JSONDecode
+jockc: cannot read the check report: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
 ```
 
 Move the flags before the verb.

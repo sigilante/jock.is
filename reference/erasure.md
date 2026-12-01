@@ -5,7 +5,7 @@ What a Jock program becomes. Types erase totally — there is no runtime type in
 > [!NOTE]
 > **GENERATED — do not edit.** `tools/refgen.py` in the compiler repo writes this page.
 >
-> channel `%rc` · commit `7af353c` (sigilante/origin-shape) · corpus 1242 vectors · 2026-12-01
+> channel `%rc` · commit `a021350` (sigilante/version-bump) · corpus 1242 vectors · 2026-12-01
 
 ## The erasure table
 

@@ -5,7 +5,7 @@ Every refusal the Jock compiler can raise, the minimal program that raises it, a
 > [!NOTE]
 > **GENERATED — do not edit.** `tools/refgen.py` in the compiler repo writes this page.
 >
-> channel `%rc` · commit `7af353c` (sigilante/origin-shape) · corpus 1242 vectors · 2026-12-01
+> channel `%rc` · commit `a021350` (sigilante/version-bump) · corpus 1242 vectors · 2026-12-01
 
 |  | count |  |
 |---|---:|---|

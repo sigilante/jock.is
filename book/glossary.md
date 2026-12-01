@@ -5,7 +5,7 @@ Jock’s vocabulary, each term pointing at the normative rule that introduces it
 > [!NOTE]
 > **GENERATED — do not edit.** `tools/refgen.py` writes this page.
 >
-> 25 terms · channel `%rc` · commit `7af353c`
+> 25 terms · channel `%rc` · commit `a021350`
 
 ## Why this is an index and not prose
 
