@@ -5,7 +5,7 @@
 > [!NOTE]
 > **GENERATED — do not edit.** `tools/refgen.py` reads the module sources and the examples that import them.
 >
-> 119 of 146 declarations pinned by a lane · channel `%rc` · commit `11c5755` (sigilante/env-join-check) · 2026-11-30
+> 119 of 146 declarations pinned by a lane · channel `%rc` · commit `7af353c` (sigilante/origin-shape) · 2026-12-01
 
 ## What counts as the standard library
 

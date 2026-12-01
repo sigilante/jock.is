@@ -5,7 +5,7 @@ The 24 refusals that exist to catch a habit from another language, each with the
 > [!NOTE]
 > **GENERATED — do not edit.** `tools/refgen.py` in the compiler repo writes this page.
 >
-> channel `%rc` · commit `11c5755` (sigilante/env-join-check) · corpus 1241 vectors · 2026-11-30
+> channel `%rc` · commit `7af353c` (sigilante/origin-shape) · corpus 1242 vectors · 2026-12-01
 
 A refusal is counted here when its `~|` clue carries a **prose sentence**. An ordinary refusal ships a tag and a position; only one that means to teach you something ships words. That is a mechanical test, so this set grows with the compiler rather than with anyone remembering to add a row.
 
